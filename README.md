@@ -1,3 +1,5 @@
+<p align="center"><a href="https://wlnw.org"><img src="https://raw.githubusercontent.com/wlnw-org/wildnetwork/main/public/logo.svg" width="72" alt="Wildlife Network logo" /></a></p>
+
 # TrailWatch
 
 **An OpenCV 5 agent that triages camera-trap footage: it finds the animal, checks whether the picture is good enough, asks a second model when its tools disagree, and decides what should happen next.**
