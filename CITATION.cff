@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use TrailWatch, please cite it, and cite the models it uses (SpeciesNet and MegaDetector); see NOTICE."
+type: software
+title: "TrailWatch"
+abstract: "An OpenCV agent that triages camera-trap footage: it finds the animal, checks whether the picture is good enough, asks a second model when its tools disagree, and decides what should happen next."
+authors:
+  - family-names: Rajiah
+    given-names: Arun
+license: Apache-2.0
+repository-code: "https://github.com/wlnw-org/trailwatch"
+keywords:
+  - camera traps
+  - OpenCV
+  - SpeciesNet
+  - MegaDetector
+  - conservation

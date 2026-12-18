@@ -6,6 +6,8 @@
 
 Built for the OpenCV AI Competition 2026 (powered by AWS), Agentic Vision track. Open source under Apache-2.0.
 
+> **Status: no longer maintained.** TrailWatch was built for a competition and is kept for reference; this repository will be archived (read-only). The code stays available under Apache-2.0. For camera-trap work that is maintained, use [Wildlife Network Studio](https://wlnw.org/studio).
+
 The hosted demo used during judging has been shut down; run it locally with the steps below. Video: https://vimeo.com/1238850212
 
 Camera traps record thousands of triggers a week; most are wind or empty frames, and a few matter, such as an elephant walking towards a village at night. Fixed "AI says X" pipelines fail quietly on animals that stand still, dark infrared frames and look-alike species. TrailWatch treats each trigger as a small investigation: the measurements OpenCV 5 makes decide the next tool call, and every alert waits for a person.
@@ -70,4 +72,4 @@ One Amazon Linux 2023 `t4g.medium` instance (AWS Graviton, arm64) started with [
 
 ## Credits
 
-Sample images: Snapshot Serengeti (Swanson et al. 2015) via LILA BC, CDLA-Permissive 1.0. Models: SpeciesNet (Google, Apache-2.0), MegaDetector v5a (MIT). Part of [Wildlife Network](https://wlnw.org), an open live map of wildlife detections.
+Sample images: Snapshot Serengeti (Swanson et al. 2015) via LILA BC, CDLA-Permissive 1.0. Models: SpeciesNet (Google, Apache-2.0), MegaDetector v5a (MIT). MegaDetector v5a needs the yolov5 package (AGPL-3.0); full list in [NOTICE](NOTICE). To cite TrailWatch, use [CITATION.cff](CITATION.cff). Part of [Wildlife Network](https://wlnw.org), an open live map of wildlife detections.
