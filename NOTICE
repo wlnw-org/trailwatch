@@ -1,0 +1,21 @@
+TrailWatch
+Copyright 2026 Arun Rajiah and contributors. Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+TrailWatch's own code is Apache-2.0. It uses the following third-party models, libraries and data, each under its
+own licence. The models are downloaded when you install the optional requirements; they are not in this repository.
+
+Models (installed with requirements-speciesnet.txt)
+- SpeciesNet, by Google (github.com/google/cameratrapai). Apache License 2.0.
+- MegaDetector v5a, by the Microsoft AI for Good Lab (github.com/microsoft/CameraTraps). MIT License.
+- The yolov5 package, which MegaDetector v5a needs, is by Ultralytics under the GNU AGPL-3.0. It is only installed
+  with requirements-speciesnet.txt. If you distribute TrailWatch together with it, the AGPL-3.0 applies to that
+  combined distribution.
+
+Libraries
+- OpenCV (opencv.org). Apache License 2.0.
+- PyTorch and torchvision (pytorch.org). BSD-style licence.
+- FastAPI, Uvicorn, NumPy and python-multipart. MIT or BSD licences.
+
+Data
+- Sample images in samples/: Snapshot Serengeti (Swanson et al. 2015, Scientific Data 2, 150026), via LILA BC,
+  under the Community Data License Agreement, Permissive, version 1.0.
